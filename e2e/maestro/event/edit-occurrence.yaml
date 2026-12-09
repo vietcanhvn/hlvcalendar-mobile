@@ -1,0 +1,22 @@
+appId: com.soluce.nextcloudcalendar
+---
+- runFlow: ../shared/ensure-home.yaml
+- runFlow: ../shared/open-event.yaml
+- tapOn:
+    id: event-detail-edit
+- tapOn: "This event only"
+- extendedWaitUntil:
+    visible:
+      id: event-form-title
+    timeout: 15000
+- runFlow:
+    file: ../shared/type-text.yaml
+    env: { FIELD: event-form-title, TEXT: "${NEW_TITLE}" }
+- scrollUntilVisible:
+    element:
+      id: event-form-save
+- tapOn:
+    id: event-form-save
+- extendedWaitUntil:
+    visible: ${NEW_TITLE}
+    timeout: 30000
