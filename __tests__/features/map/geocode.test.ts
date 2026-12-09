@@ -44,7 +44,7 @@ describe('geocodeLocation', () => {
     await geocodeLocation('Paris', 'fr');
     const init = fetchSpy.mock.calls[0][1] as { headers: Record<string, string> };
     expect(init.headers['Accept-Language']).toBe('fr');
-    expect(init.headers['User-Agent']).toContain('Nextcloud Calendar Mobile');
+    expect(init.headers['User-Agent']).toContain('HaiLua Calendar');
   });
 
   it('returns null when Nominatim returns an empty array', async () => {

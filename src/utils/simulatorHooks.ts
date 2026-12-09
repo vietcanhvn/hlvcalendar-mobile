@@ -1,11 +1,19 @@
 import { Platform, Settings } from 'react-native';
 import { File, Paths } from 'expo-file-system';
 
-export const SIMULATOR_HOOKS = Platform.OS === 'ios' && Settings.get('HLVSim') != null;
+function readSetting(key: string): unknown {
+  try {
+    return Settings.get(key);
+  } catch {
+    return null;
+  }
+}
+
+export const SIMULATOR_HOOKS = Platform.OS === 'ios' && readSetting('HLVSim') != null;
 
 export function simulatorScreen(): string | null {
   if (!SIMULATOR_HOOKS) return null;
-  const screen = Settings.get('HLVScreen');
+  const screen = readSetting('HLVScreen');
   return typeof screen === 'string' && screen ? screen : null;
 }
 
@@ -18,6 +26,6 @@ export function writeSimulatorLoginUrl(loginUrl: string): void {
 
 export function simulatorSetting(key: string): string | null {
   if (!SIMULATOR_HOOKS) return null;
-  const value = Settings.get(key);
+  const value = readSetting(key);
   return typeof value === 'string' && value ? value : null;
 }

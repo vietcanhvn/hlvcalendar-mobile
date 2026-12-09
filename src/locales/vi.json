@@ -309,7 +309,9 @@
       "name": "HaiLua Calendar",
       "description": "Lịch và việc cần làm của HaiLua: xem lịch, tạo sự kiện, thêm và hoàn thành công việc, theo dõi thẻ Deck — tất cả đồng bộ với máy chủ HaiLua của bạn.",
       "github": "Xem trên GitHub",
-      "reportBug": "Báo lỗi"
+      "reportBug": "Báo lỗi",
+      "nameTasks": "HaiLua Tasks",
+      "descriptionTasks": "Việc cần làm của HaiLua: thêm việc, đặt hạn, đánh dấu hoàn thành, sắp xếp theo danh sách — đồng bộ với máy chủ HaiLua của bạn."
     },
     "notifications": {
       "title": "Thông báo",

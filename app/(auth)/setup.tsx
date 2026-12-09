@@ -1,3 +1,4 @@
+import { IS_TASKS_APP } from '@/utils/appVariant';
 import { useEffect, useRef, useState } from 'react';
 import * as Crypto from 'expo-crypto';
 import { StyleSheet, KeyboardAvoidingView, ScrollView, type TextInput } from 'react-native';
@@ -216,7 +217,7 @@ export default function SetupScreen() {
       <KeyboardAvoidingView style={styles.flex} behavior="padding">
         <ScrollView style={styles.flex} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
           <Stack gap={8}>
-            <Typography variant="caption" color="primary" weight="700">{t('setup.brand')}</Typography>
+            <Typography variant="caption" color="primary" weight="700">{IS_TASKS_APP ? t('tabs.tasks') : t('setup.brand')}</Typography>
             <Typography variant="h2">{t('setup.title')}</Typography>
           </Stack>
 

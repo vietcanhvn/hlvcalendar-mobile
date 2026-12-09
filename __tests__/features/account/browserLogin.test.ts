@@ -47,7 +47,7 @@ describe('loginWithBrowser', () => {
     expect(mockDismissAuthSession).toHaveBeenCalledTimes(1);
     expect(mockOpenAuthSession).toHaveBeenCalledWith(
       `${baseUrl}/login/v2/flow/abc`,
-      'nextcloud-calendar://login',
+      'hailua://login',
       { preferEphemeralSession: true },
     );
     expect(mockPollLoginFlow).toHaveBeenCalledWith({ baseUrl, pollToken: 'poll-token' });

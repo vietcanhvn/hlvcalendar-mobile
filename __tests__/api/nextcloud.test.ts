@@ -160,7 +160,7 @@ describe('startLoginFlow', () => {
       'https://cloud.example.com/index.php/login/v2',
       expect.objectContaining({
         method: 'POST',
-        headers: expect.objectContaining({ 'User-Agent': 'Nextcloud Calendar (iOS)' }),
+        headers: expect.objectContaining({ 'User-Agent': 'HaiLua Calendar (iOS)' }),
       })
     );
     expect(mockFetch.mock.calls[0][1].headers).not.toHaveProperty('Authorization');

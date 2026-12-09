@@ -229,6 +229,7 @@ describe('SetupScreen browser login', () => {
   it('asks for the server URL before opening the browser', async () => {
     const { getByTestId } = render(<SetupScreen />, { wrapper });
 
+    fireEvent.changeText(getByTestId('setup-server-url'), '');
     await act(async () => { fireEvent.press(getByTestId('setup-login-browser')); });
 
     expect(getByTestId('setup-error')).toHaveTextContent(i18n.t('setup.errors.required'));

@@ -1,3 +1,4 @@
+import { IS_TASKS_APP } from '@/utils/appVariant';
 import { Image, Linking } from 'react-native';
 import Constants from 'expo-constants';
 import Ionicons from '@expo/vector-icons/Ionicons';
@@ -23,12 +24,12 @@ export default function AboutScreen() {
           source={require('../../../assets/icon.png')}
           style={{ width: 72, height: 72, borderRadius: 16 }}
         />
-        <Typography variant="title">{t('settings.about.name')}</Typography>
+        <Typography variant="title">{IS_TASKS_APP ? t('settings.about.nameTasks') : t('settings.about.name')}</Typography>
         <Typography variant="caption" color="secondary">
           {t('settings.version', { version: appVersion })}
         </Typography>
         <Typography variant="caption" color="secondary" align="center">
-          {t('settings.about.description')}
+          {(IS_TASKS_APP ? t('settings.about.descriptionTasks') : t('settings.about.description'))}
         </Typography>
       </Stack>
 

@@ -309,7 +309,9 @@
       "name": "HaiLua Calendar",
       "description": "HaiLua calendar and to-dos: view your calendar, create events, add and complete tasks and follow Deck cards, all synced with your HaiLua server.",
       "github": "Bekijken op GitHub",
-      "reportBug": "Een bug melden"
+      "reportBug": "Een bug melden",
+      "nameTasks": "HaiLua Tasks",
+      "descriptionTasks": "HaiLua to-dos: add tasks, set due dates, check them off and organise them in lists — synced with your HaiLua server."
     },
     "notifications": {
       "title": "Meldingen",

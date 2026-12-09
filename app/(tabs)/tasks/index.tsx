@@ -5,6 +5,7 @@ import { useFocusEffect, useRouter, useTheme } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Check, Circle, CheckCircle2 } from 'lucide-react-native';
 import dayjs from 'dayjs';
+import localizedFormat from 'dayjs/plugin/localizedFormat';
 import { useAccounts } from '@/hooks/useAccounts';
 import { useCalendars } from '@/hooks/useCalendars';
 import { useAccountStore } from '@/stores/accountStore';
@@ -15,6 +16,8 @@ import { setVtodoCompleted } from '@/utils/vtodo';
 import { CalendarFab } from '@/features/calendar/components/CalendarFab';
 import { isTaskList, useTaskItems, type TaskItem } from '@/features/tasks/useTaskLists';
 import { ViewContainer, Stack, Typography, ScreenHeader, Chip, Toggle, Button } from '@/ui/components';
+
+dayjs.extend(localizedFormat);
 
 const ALL = '__all__';
 
